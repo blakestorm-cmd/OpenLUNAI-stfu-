@@ -267,6 +267,15 @@ public static class ThemeSeedPresets
         new("violet", "Violet", "#7E57C2"),
         new("magenta", "Magenta", "#D81B60"),
         new("slate", "Slate", "#546E7A"),
-        new("graphite", "Graphite", "#455A64")
+        new("graphite", "Graphite", "#455A64"),
+
+        // --- LUNAI Vocaloid Series ---
+        new("vocaloid1", "Vocaloid 1", "#C8B87A"),
+        new("vocaloid2", "Vocaloid 2", "#A8C000"),
+        new("vocaloid3", "Vocaloid 3", "#009688"),
+        new("vocaloid4", "Vocaloid 4", "#5C6BC0"),
+        new("vocaloid5", "Vocaloid 5", "#0288D1"),
+        new("vocaloid6", "Vocaloid 6", "#880E4F"),
+        new("vocaloid7", "Vocaloid 7", "#6A0036")
     ];
 }
